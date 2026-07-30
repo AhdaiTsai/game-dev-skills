@@ -1,0 +1,23 @@
+.omo/
+.opencode/
+opencode.json
+# Generated spec artifacts (output of running skills — never commit)
+docs/game_dev/
+skills/superpowers
+src
+tests
+dist
+node_modules
+*.log
+*.ts
+*.js
+package-lock.json
+package.json
+tsconfig.json
+# Generated project artifacts (output of execute-build-pipeline — never commit)
+project1/
+.project1/
+.playwright-mcp/
+.game-dev-config.json
+.claude
+.scratch
